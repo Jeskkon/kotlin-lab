@@ -1,5 +1,3 @@
-package main.basics
-
 fun main(){
     //?. - safe call -----------------------------
     val a: String? = null
